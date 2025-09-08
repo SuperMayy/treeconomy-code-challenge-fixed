@@ -1,0 +1,77 @@
+/** @format */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  color: var(--dark-green);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.projectsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* The box shadow was uncommented/defined to restores the subtle depth for the cards and make the hover effect visually meaningful. */
+.projectCard {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  padding: 1.5rem;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  border: 1px solid #eee;
+}
+
+.projectCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.projectCard h2 {
+  color: var(--primary-green);
+  margin-top: 0;
+  border-bottom: 2px solid var(--light-gray);
+  padding-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.projectCard p {
+  margin: 0.75rem 0;
+  line-height: 1.6;
+}
+
+.projectCard .stat {
+  font-weight: 600;
+  color: var(--dark-green);
+  font-size: 1.1rem;
+}
+
+.loading,
+.error,
+.info {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #888;
+  padding: 3rem;
+  grid-column: 1 / -1;
+}
+
+.error {
+  color: #d9534f;
+}
